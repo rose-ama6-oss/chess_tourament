@@ -1,0 +1,43 @@
+[flake8]
+# Configuration flake8 pour le projet de tournoi d'échecs
+
+# Longueur maximale des lignes
+max-line-length = 88
+
+# Fichiers et dossiers à ignorer
+exclude = 
+    .venv,
+    venv,
+    __pycache__,
+    .git,
+    .pytest_cache,
+    build,
+    dist,
+    *.egg-info,
+    flake8-report
+
+# Erreurs à ignorer
+ignore = 
+    E203,
+    W503,
+    E501,
+    W292,
+    W293,
+    E305
+
+# Nombre maximum de complexité cyclomatique
+max-complexity = 10
+
+# Nombre de caractères par ligne (plus strict que PEP 8)
+# max-line-length déjà défini plus haut
+
+# Fichiers à analyser
+# Par défaut, flake8 analyse tous les fichiers .py dans le répertoire courant
+# et ses sous-répertoires, sauf ceux exclus
+
+# Format de sortie
+format = %(path)s:%(row)d:%(col)d: %(code)s %(text)s
+
+# Statistiques
+statistics = True
+count = True
